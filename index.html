@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width" />
+  <title>Fachriditya Tbk — Ekosistem Bisnis Terintegrasi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<!-- =====================================================
+  PALETTE (hardcoded, tidak pakai custom token):
+  Background utama  : #f8f9fa  (off-white)
+  Teks utama        : #0f1923  (navy gelap)
+  Aksen / CTA       : #0e7490  (teal-700)
+  Dark section bg   : #0f1923  (navy)
+  Muted text        : #64748b  (slate-500)
+  Card bg           : #ffffff
+  Border light      : rgba(15,25,35,0.10)
+====================================================== -->
+
+<body style="font-family:'Plus Jakarta Sans',sans-serif; background:#f8f9fa; color:#0f1923; margin:0; overflow-x:hidden;">
+
+<!-- ============================================================
+  NAVBAR — sticky, logo kiri · nav tengah · CTA kanan
+  (Wireframe: sticky top, logo bold kiri, 4 link, Sign Up button kanan)
+============================================================ -->
+<nav id="navbar" style="position:sticky;top:0;z-index:50;background:#f8f9fa;border-bottom:1px solid rgba(15,25,35,0.08);transition:box-shadow .3s;">
+  <div style="max-width:1440px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 40px;">
+
+    <!-- Logo -->
+    <a href="#" style="text-decoration:none;display:flex;align-items:center;gap:10px;">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <rect width="32" height="32" rx="8" fill="#0e7490"/>
+        <path d="M8 10h16M8 16h11M8 22h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <b style="font-size:20px;letter-spacing:-.5px;color:#0f1923;text-transform:uppercase;font-weight:800;">FACHRIDITYA</b>
+    </a>
+
+    <!-- Nav links + CTA nempel kanan -->
+    <div style="display:flex;align-items:center;gap:40px;">
+      <div class="nav-links" style="display:flex;align-items:center;gap:40px;font-size:16px;font-weight:500;">
+        <a href="#tentang"  class="nav-link">Tentang</a>
+        <a href="#sektor"   class="nav-link">Sektor</a>
+        <a href="#unggulan" class="nav-link">Unggulan</a>
+        <a href="#partner"  class="nav-link">Partner</a>
+      </div>
+      <a href="#gabung" class="nav-cta" style="font-size:16px;font-weight:600;padding:8px 22px;border:1.5px solid #0f1923;border-radius:6px;color:#0f1923;text-decoration:none;transition:all .2s;">
+        Bergabung
+      </a>
+      <button id="hamburger" class="hamburger-btn" aria-label="Menu">
+        <span class="ham"></span>
+        <span class="ham"></span>
+        <span class="ham"></span>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" style="max-height:0;overflow:hidden;transition:max-height .5s ease;background:#f8f9fa;border-top:1px solid rgba(15,25,35,0.06);">
+    <div style="display:flex;flex-direction:column;padding:20px 40px;gap:16px;font-size:16px;font-weight:500;">
+      <a href="#tentang"  class="mobile-link">Tentang</a>
+      <a href="#sektor"   class="mobile-link">Sektor</a>
+      <a href="#unggulan" class="mobile-link">Unggulan</a>
+      <a href="#partner"  class="mobile-link">Partner</a>
+      <a href="#gabung"   style="color:#0e7490;font-weight:700;text-decoration:none;padding-top:8px;border-top:1px solid rgba(15,25,35,0.06);">Bergabung →</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ============================================================
+  HERO — bg off-white, teks center, tombol, browser mockup bawah
+  (Wireframe: bg-whitesmoke · center text · cta button · Browser.svg)
+============================================================ -->
+<section id="tentang" style="background:#f8f9fa;position:relative;overflow:hidden;">
+  <!-- Ambient glow -->
+  <div style="position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:600px;height:300px;background:rgba(14,116,144,0.08);border-radius:50%;filter:blur(80px);pointer-events:none;"></div>
+
+  <div class="hero-container" style="max-width:1440px;margin:0 auto;padding:80px 298px 28px;display:flex;flex-direction:column;align-items:center;gap:56px;text-align:center;position:relative;z-index:1;">
+
+    <!-- Text block -->
+    <div class="reveal" style="max-width:787px;width:100%;display:flex;flex-direction:column;align-items:center;gap:24px;">
+
+      <!-- Badge -->
+      <div style="display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(14,116,144,0.35);background:rgba(14,116,144,0.07);border-radius:999px;padding:6px 16px;">
+        <span style="width:6px;height:6px;border-radius:50%;background:#0e7490;display:inline-block;"></span>
+        <span style="font-size:11px;font-weight:600;letter-spacing:.15em;color:#0e7490;text-transform:uppercase;font-family:monospace;">Perusahaan Terbuka · Est. 2024</span>
+      </div>
+
+      <!-- H1 -->
+      <h1 class="hero-h1" style="font-size:48px;font-weight:800;line-height:1.1;letter-spacing:-.5px;color:#0f1923;">
+        Ekosistem Bisnis<br/>
+        <span style="color:#0e7490;">Terintegrasi</span> &amp; Berkelanjutan
+      </h1>
+
+      <!-- Subtext -->
+      <p class="hero-p" style="font-size:18px;color:#64748b;line-height:1.65;max-width:570px;">
+        Fachriditya Tbk membangun masa depan melalui tiga pilar utama Kesehatan, Pendidikan, dan Ekonomi yang saling mendukung untuk meningkatkan kualitas hidup masyarakat secara menyeluruh.
+      </p>
+
+      <!-- CTA -->
+      <a href="#sektor" class="hero-cta" style="display:inline-flex;align-items:center;gap:8px;background:#0f1923;color:#fff;font-size:18px;font-weight:600;padding:16px 32px;border-radius:6px;text-decoration:none;transition:background .25s;">
+        Jelajahi Sektor
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <!-- "Browser" mockup — sesuai wireframe ada gambar product di bawah CTA -->
+    <div class="reveal hero-mockup-wrap" style="width:100%;max-width:900px;">
+      <div class="browser-mockup" style="background:#fff;border:1px solid rgba(15,25,35,0.10);border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(14,116,144,0.10),0 4px 16px rgba(15,25,35,0.06);">
+        <!-- Browser chrome -->
+        <div style="background:rgba(15,25,35,0.04);border-bottom:1px solid rgba(15,25,35,0.08);display:flex;align-items:center;gap:8px;padding:12px 16px;">
+          <span style="width:12px;height:12px;border-radius:50%;background:rgba(239,68,68,.5);display:inline-block;"></span>
+          <span style="width:12px;height:12px;border-radius:50%;background:rgba(234,179,8,.5);display:inline-block;"></span>
+          <span style="width:12px;height:12px;border-radius:50%;background:rgba(34,197,94,.5);display:inline-block;"></span>
+          <div style="margin-left:12px;flex:1;max-width:280px;background:rgba(15,25,35,0.05);border-radius:4px;padding:4px 12px;font-size:11px;font-family:monospace;color:#64748b;">
+            fachriditya.co.id
+          </div>
+        </div>
+        <!-- Mockup content: 3 kartu preview bisnis -->
+        <div style="padding:32px;display:flex;flex-direction:column;gap:20px;">
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;" class="mockup-grid">
+            <!-- Kesehatan card -->
+            <div style="background:#f0fdfa;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(14,116,144,0.12);">
+              <div style="width:36px;height:36px;border-radius:8px;background:rgba(14,116,144,0.15);display:flex;align-items:center;justify-content:center;">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 3v12M3 9h12" stroke="#0e7490" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </div>
+              <div style="font-size:13px;font-weight:600;color:#0f1923;">Kesehatan</div>
+              <div style="height:6px;background:rgba(15,25,35,0.08);border-radius:4px;width:80%;"></div>
+              <div style="height:6px;background:rgba(15,25,35,0.05);border-radius:4px;width:55%;"></div>
+            </div>
+            <!-- Pendidikan card -->
+            <div style="background:#faf8ff;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(109,40,217,0.10);">
+              <div style="width:36px;height:36px;border-radius:8px;background:rgba(109,40,217,0.10);display:flex;align-items:center;justify-content:center;">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 7l7-4 7 4-7 4-7-4z" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 9v5a7 7 0 007 0V9" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div style="font-size:13px;font-weight:600;color:#0f1923;">Pendidikan</div>
+              <div style="height:6px;background:rgba(15,25,35,0.08);border-radius:4px;width:70%;"></div>
+              <div style="height:6px;background:rgba(15,25,35,0.05);border-radius:4px;width:45%;"></div>
+            </div>
+            <!-- Ekonomi card -->
+            <div style="background:#fffbf0;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(180,140,0,0.10);">
+              <div style="width:36px;height:36px;border-radius:8px;background:rgba(180,140,0,0.10);display:flex;align-items:center;justify-content:center;">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 14l4-5 3 3 3-4 3 6H3z" fill="rgba(161,118,0,.6)"/><circle cx="13" cy="5" r="2" fill="rgba(161,118,0,.6)"/></svg>
+              </div>
+              <div style="font-size:13px;font-weight:600;color:#0f1923;">Ekonomi</div>
+              <div style="height:6px;background:rgba(15,25,35,0.08);border-radius:4px;width:90%;"></div>
+              <div style="height:6px;background:rgba(15,25,35,0.05);border-radius:4px;width:60%;"></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:center;">
+            <div style="height:6px;background:rgba(14,116,144,0.20);border-radius:99px;flex:1;"></div>
+            <div style="height:6px;background:rgba(15,25,35,0.06);border-radius:99px;width:30%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+  TESTIMONIAL / QUOTE — bg off-white, center, avatar
+  (Wireframe: bg-whitesmoke · quote besar · avatar bulat · nama)
+============================================================ -->
+<section style="background:#f8f9fa;padding:132px 230px;text-align:center;" class="quote-section">
+  <div style="max-width:780px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:20px;" class="reveal">
+    <p class="quote-text" style="font-size:24px;font-weight:600;line-height:1.4;color:#0f1923;">
+      "Kami tidak hanya membangun bisnis, kami membangun ekosistem yang saling mengangkat."
+    </p>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:8px;">
+      <!-- Avatar -->
+      <div style="width:40px;height:40px;border-radius:50%;background:#0f1923;display:flex;align-items:center;justify-content:center;">
+        <span style="font-size:10px;color:#fff;font-family:monospace;font-weight:600;letter-spacing:.05em;">FD</span>
+      </div>
+      <p style="font-size:14px;color:#64748b;letter-spacing:.05em;font-weight:500;">
+        Pendiri &amp; Visioner, Fachriditya Tbk
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+  DARK SECTION — 2 kolom: teks kiri + visual kanan
+  (Wireframe: bg-black · 2 col · sub-testimonial + 2 rect overlay)
+============================================================ -->
+<section style="background:#0f1923;color:#fff;padding:157px 235px;" class="dark-section">
+  <div style="max-width:1440px;margin:0 auto;display:flex;gap:64px;align-items:flex-start;" class="dark-inner">
+
+    <!-- Kiri: teks -->
+    <div style="flex:1;display:flex;flex-direction:column;gap:48px;" class="reveal">
+      <div style="display:flex;flex-direction:column;gap:24px;">
+        <span style="font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.35);text-transform:uppercase;font-family:monospace;font-weight:500;">Visi Perusahaan</span>
+        <h2 class="dark-h2" style="font-size:32px;font-weight:700;line-height:1.25;color:#fff;">
+          Tiga Pilar yang Menggerakkan Indonesia
+        </h2>
+        <p class="dark-p" style="font-size:18px;color:rgba(255,255,255,.65);line-height:1.65;">
+          Fachriditya Tbk beroperasi di sektor Kesehatan, Pendidikan, dan Ekonomi. Ketiganya bukan entitas terpisah, melainkan ekosistem yang saling memperkuat untuk menciptakan dampak nyata bagi masyarakat luas.
+        </p>
+      </div>
+
+      <!-- Sub-testimonial dengan avatar kecil — persis wireframe -->
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,.4);">
+        <p style="line-height:1.5;">
+          "Diversifikasi bisnis kami bukan sekadar strategi bisnis, ini adalah komitmen untuk hadir di setiap aspek kehidupan manusia, dari lahir hingga tiada, untuk sehat dan sejahtera."
+        </p>
+        <div style="display:flex;align-items:center;gap:8px;margin-top:4px;">
+          <div style="width:24px;height:24px;border-radius:50%;background:rgba(14,116,144,.5);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <span style="font-size:8px;color:#fff;font-family:monospace;">FD</span>
+          </div>
+          <span>Dewan Direksi, Fachriditya Tbk</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kanan: 2 rect overlay (wireframe exact) -->
+    <div style="flex:1;min-width:0;position:relative;height:286px;" class="reveal-right dark-visual">
+      <!-- Rect belakang -->
+      <div style="position:absolute;top:0;left:91px;width:340px;height:220px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.10);"></div>
+      <!-- Rect depan -->
+      <div style="position:absolute;top:53px;left:0;width:340px;height:220px;background:rgba(14,116,144,0.12);border:1px solid rgba(14,116,144,0.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;">
+        <span style="font-size:11px;font-family:monospace;color:rgba(255,255,255,.2);text-transform:uppercase;letter-spacing:.15em;">Berdiri</span>
+        <span style="font-size:72px;font-weight:800;color:rgba(255,255,255,.06);line-height:1;">2024</span>
+        <span style="font-size:10px;font-family:monospace;color:rgba(14,116,144,.5);text-transform:uppercase;letter-spacing:.12em;">Jakarta, Indonesia</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+  FEATURES GRID — heading center, 4 dark card, 4 white card
+  (Wireframe: bg-whitesmoke · h2+p center · 4 black box · 4 white box)
+============================================================ -->
+<section id="sektor" style="background:#f8f9fa;padding-top:96px;padding-bottom:137px;" class="grid-section">
+  <div style="max-width:1440px;margin:0 auto;padding:0 135px;display:flex;flex-direction:column;gap:64px;" class="grid-inner">
+
+    <!-- Heading -->
+    <div style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:24px;" class="reveal">
+      <h2 class="grid-h2" style="font-size:32px;font-weight:700;color:#0f1923;">Sektor Bisnis Kami</h2>
+      <p class="grid-p" style="font-size:18px;color:#64748b;line-height:1.45;max-width:480px;">
+        "Inovatif, modern, dan berpengaruh dalam berbagai aspek kehidupan."
+      </p>
+    </div>
+
+    <!-- Row 1: 4 dark image cards (wireframe: 4 black box atas, h-270) -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:30px;" class="sector-grid reveal">
+
+      <!-- Kesehatan — gambar rumah sakit -->
+      <div class="sector-card" style="height:270px;position:relative;overflow:hidden;cursor:pointer;background:#0f1923;">
+        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&q=80&auto=format&fit=crop" alt="Rumah Sakit" style="width:100%;height:100%;object-fit:cover;opacity:.45;transition:opacity .35s,transform .35s;position:absolute;inset:0;" class="sector-img"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(15,25,35,.85) 0%,transparent 60%);z-index:1;"></div>
+        <div style="position:absolute;bottom:0;left:0;right:0;padding:20px;z-index:2;">
+          <span style="font-size:10px;font-family:monospace;letter-spacing:.15em;color:rgba(255,255,255,.5);text-transform:uppercase;display:block;margin-bottom:4px;">Kesehatan</span>
+          <span style="font-size:16px;font-weight:600;color:#fff;">Rumah Sakit</span>
+        </div>
+      </div>
+
+      <!-- Pendidikan — gambar sekolah internasional -->
+      <div class="sector-card" style="height:270px;position:relative;overflow:hidden;cursor:pointer;background:#0f1923;">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80&auto=format&fit=crop" alt="Sekolah" style="width:100%;height:100%;object-fit:cover;opacity:.45;transition:opacity .35s,transform .35s;position:absolute;inset:0;" class="sector-img"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(15,25,35,.85) 0%,transparent 60%);z-index:1;"></div>
+        <div style="position:absolute;bottom:0;left:0;right:0;padding:20px;z-index:2;">
+          <span style="font-size:10px;font-family:monospace;letter-spacing:.15em;color:rgba(255,255,255,.5);text-transform:uppercase;display:block;margin-bottom:4px;">Pendidikan</span>
+          <span style="font-size:16px;font-weight:600;color:#fff;">Sekolah Internasional</span>
+        </div>
+      </div>
+
+      <!-- Ekonomi Primer — gambar pasar/food -->
+      <div class="sector-card" style="height:270px;position:relative;overflow:hidden;cursor:pointer;background:#0f1923;">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80&auto=format&fit=crop" alt="Ekonomi Primer" style="width:100%;height:100%;object-fit:cover;opacity:.45;transition:opacity .35s,transform .35s;position:absolute;inset:0;" class="sector-img"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(15,25,35,.85) 0%,transparent 60%);z-index:1;"></div>
+        <div style="position:absolute;bottom:0;left:0;right:0;padding:20px;z-index:2;">
+          <span style="font-size:10px;font-family:monospace;letter-spacing:.15em;color:rgba(255,255,255,.5);text-transform:uppercase;display:block;margin-bottom:4px;">Ekonomi Primer</span>
+          <span style="font-size:16px;font-weight:600;color:#fff;">Sandang, Pangan, Papan</span>
+        </div>
+      </div>
+
+      <!-- Ekonomi Tersier — gambar game/creative -->
+      <div class="sector-card" style="height:270px;position:relative;overflow:hidden;cursor:pointer;background:#0f1923;">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&q=80&auto=format&fit=crop" alt="Industri Kreatif" style="width:100%;height:100%;object-fit:cover;opacity:.45;transition:opacity .35s,transform .35s;position:absolute;inset:0;" class="sector-img"/>
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(15,25,35,.85) 0%,transparent 60%);z-index:1;"></div>
+        <div style="position:absolute;bottom:0;left:0;right:0;padding:20px;z-index:2;">
+          <span style="font-size:10px;font-family:monospace;letter-spacing:.15em;color:rgba(255,255,255,.5);text-transform:uppercase;display:block;margin-bottom:4px;">Ekonomi Sekunder</span>
+          <span style="font-size:16px;font-weight:600;color:#fff;">Teknologi &amp; Transportasi</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Row 2: 4 white feature cards (wireframe: 4 white box bawah) -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:30px;" class="feature-grid reveal">
+
+      <div class="feature-card" style="background:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:24px;gap:74px;border:1px solid rgba(15,25,35,0.08);cursor:pointer;">
+        <p style="font-size:20px;font-weight:600;line-height:1.3;color:#0f1923;">Rumah Sakit</p>
+        <p style="font-size:13px;color:#64748b;font-family:monospace;">Lihat lebih lanjut ›</p>
+      </div>
+
+      <div class="feature-card" style="background:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:24px;gap:74px;border:1px solid rgba(15,25,35,0.08);cursor:pointer;">
+        <p style="font-size:20px;font-weight:600;line-height:1.3;color:#0f1923;">Sekolah Internasional</p>
+        <p style="font-size:13px;color:#64748b;font-family:monospace;">Lihat lebih lanjut ›</p>
+      </div>
+
+      <div class="feature-card" style="background:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:24px;gap:74px;border:1px solid rgba(15,25,35,0.08);cursor:pointer;">
+        <p style="font-size:20px;font-weight:600;line-height:1.3;color:#0f1923;">Makanan, Fashion &amp; Properti</p>
+        <p style="font-size:13px;color:#64748b;font-family:monospace;">Lihat lebih lanjut ›</p>
+      </div>
+
+      <div class="feature-card" style="background:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:24px;gap:74px;border:1px solid rgba(15,25,35,0.08);cursor:pointer;">
+        <p style="font-size:20px;font-weight:600;line-height:1.3;color:#0f1923;">Industri Teknologi &amp; Transportasi</p>
+        <p style="font-size:13px;color:#64748b;font-family:monospace;">Lihat lebih lanjut ›</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+  FEATURE DETAIL — gambar KIRI besar, teks KANAN
+  (Wireframe: bg-whitesmoke · black box kiri min-w-720 · teks kanan w-422 · pb-178)
+============================================================ -->
+<section id="unggulan" style="background:#f8f9fa;display:flex;align-items:stretch;" class="detail-section">
+
+  <!-- Kiri: gambar transportasi / toko buku (wireframe: black bg box kiri) -->
+  <div style="flex:1;min-height:600px;background:#0f1923;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;" class="detail-img-wrap">
+    <!-- Gambar latar: transportasi kota -->
+    <img src="https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?w=900&q=80&auto=format&fit=crop" alt="Transportasi" style="width:100%;height:100%;object-fit:cover;opacity:.35;position:absolute;inset:0;"/>
+    <!-- Overlay gradient -->
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,25,35,.8),rgba(14,116,144,.3));"></div>
+
+    <!-- White rect di tengah — persis wireframe -->
+    <div style="position:absolute;top:20%;bottom:20%;left:27.5%;right:28%;border:1px solid rgba(255,255,255,.2);background:rgba(15,25,35,.5);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;z-index:10;">
+      <div style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px;padding:24px;">
+        <span style="font-size:10px;font-family:monospace;color:rgba(255,255,255,.25);text-transform:uppercase;letter-spacing:.2em;">Ekonomi Sekunder</span>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <!-- Transportasi -->
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:36px;height:36px;border-radius:6px;background:rgba(14,116,144,.25);display:flex;align-items:center;justify-content:center;">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="6" width="14" height="9" rx="2" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/><path d="M5 6V4a4 4 0 018 0v2" stroke="rgba(255,255,255,.7)" stroke-width="1.5" stroke-linecap="round"/><circle cx="6" cy="15" r="1.5" fill="rgba(255,255,255,.7)"/><circle cx="12" cy="15" r="1.5" fill="rgba(255,255,255,.7)"/></svg>
+            </div>
+            <span style="font-size:13px;color:rgba(255,255,255,.55);font-weight:500;">Transportasi</span>
+          </div>
+          <!-- Toko Buku -->
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:36px;height:36px;border-radius:6px;background:rgba(14,116,144,.25);display:flex;align-items:center;justify-content:center;">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="2" width="12" height="14" rx="2" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/><path d="M6 6h6M6 9h4" stroke="rgba(255,255,255,.7)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <span style="font-size:13px;color:rgba(255,255,255,.55);font-weight:500;">Teknologi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="position:absolute;bottom:32px;left:32px;font-size:10px;font-family:monospace;color:rgba(255,255,255,.2);text-transform:uppercase;letter-spacing:.15em;z-index:10;">
+      Mobilitas · Literasi · Pertumbuhan
+    </div>
+  </div>
+
+  <!-- Kanan: teks (wireframe: w-422, pb-178) -->
+  <div style="width:422px;flex-shrink:0;display:flex;flex-direction:column;justify-content:flex-end;padding:56px 48px 178px 48px;gap:40px;" class="detail-text">
+    <span style="font-size:11px;font-family:monospace;letter-spacing:.2em;color:#64748b;text-transform:uppercase;font-weight:500;">Sektor Unggulan</span>
+    <b style="font-size:32px;font-weight:700;line-height:1.3;color:#0f1923;display:block;">
+      Penunjang Mobilitas &amp; Kemajuan Bangsa
+    </b>
+    <div style="display:flex;flex-direction:column;gap:24px;">
+      <p style="font-size:20px;color:#64748b;line-height:1.5;">
+        Sektor sekunder Fachriditya Tbk hadir melalui layanan transportasi yang menghubungkan manusia, dan teknologi yang memajukan kreatifitas bangsa. Dua bisnis, satu misi: memajukan masyarakat.
+      </p>
+      <a href="#gabung" class="learn-btn" style="display:inline-flex;width:fit-content;align-items:center;gap:8px;border:1.5px solid #0f1923;font-size:18px;font-weight:600;color:#0f1923;padding:12px 24px;border-radius:6px;text-decoration:none;transition:all .2s;">
+        Pelajari Lebih Lanjut
+      </a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+  CTA / FORM — bg off-white, teks center, email + password + tombol
+  (Wireframe: bg-whitesmoke · "Try for free" · form 2 input + submit)
+============================================================ -->
+<section id="gabung" style="background:#f8f9fa;padding:120px 0;text-align:center;" class="cta-section">
+  <div style="max-width:1440px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:48px;" class="reveal">
+
+    <p class="cta-p" style="font-size:20px;font-weight:600;color:#0f1923;line-height:1.4;">
+      Jadilah bagian dari ekosistem masa depan.
+    </p>
+
+    <div style="width:360px;display:flex;flex-direction:column;gap:24px;text-align:left;" class="cta-form">
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <!-- Email input -->
+        <div class="input-wrap" style="height:64px;border-radius:6px;border:1.5px solid #0f1923;background:#fff;display:flex;align-items:center;padding:0 24px;transition:border-color .2s,box-shadow .2s;">
+          <input type="email" id="email-input" placeholder="email"
+            style="width:100%;background:transparent;font-size:20px;color:#0f1923;font-family:'Plus Jakarta Sans',sans-serif;border:none;outline:none;"/>
+        </div>
+        <!-- Password input -->
+        <div class="input-wrap" style="height:64px;border-radius:6px;border:1.5px solid #0f1923;background:#fff;display:flex;align-items:center;padding:0 24px;transition:border-color .2s,box-shadow .2s;">
+          <input type="password" id="pass-input" placeholder="kata sandi"
+            style="width:100%;background:transparent;font-size:20px;color:#0f1923;font-family:'Plus Jakarta Sans',sans-serif;border:none;outline:none;"/>
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <button id="submit-btn" style="width:100%;height:64px;background:#0f1923;color:#fff;font-size:18px;font-weight:700;border:none;border-radius:6px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;transition:background .3s,transform .1s;font-family:'Plus Jakarta Sans',sans-serif;">
+        <span id="btn-text">Mulai Bergabung</span>
+        <span id="btn-check" style="display:none;font-size:20px;">✓</span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+  FOOTER — bg navy, nav links, divider, social, copyright
+  (Wireframe: bg-black · footer nav · divider · copyright)
+============================================================ -->
+<footer id="partner" style="background:#0f1923;color:#fff;padding:111px 220px 80px;display:flex;flex-direction:column;gap:54px;position:relative;overflow:hidden;" class="footer-section">
+
+  <!-- Glow aksen -->
+  <div style="position:absolute;bottom:0;right:0;width:400px;height:200px;background:rgba(14,116,144,.08);border-radius:50%;filter:blur(80px);pointer-events:none;"></div>
+
+  <!-- Footer nav (wireframe: 7 item, ada nama besar di tengah) -->
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;position:relative;z-index:1;" class="footer-nav">
+    <b style="font-size:14px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;">Kesehatan</b>
+    <b style="font-size:14px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;">Pendidikan</b>
+    <b style="font-size:14px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;">Sumber Daya</b>
+    <b style="font-size:14px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;">Tentang</b>
+    <b style="font-size:14px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;">Blog</b>
+    <b style="font-size:14px;font-weight:600;color:rgba(255,255,255,.7);letter-spacing:.05em;">Dukungan</b>
+  </div>
+
+  <!-- Divider -->
+  <hr style="border:none;border-top:1px solid rgba(255,255,255,.08);position:relative;z-index:1;"/>
+
+  <!-- Social icons -->
+  <div style="display:flex;justify-content:center;position:relative;z-index:1;">
+    <div style="display:flex;align-items:center;gap:12px;" class="social-row">
+      <a href="#" class="social-pill">LinkedIn</a>
+      <a href="#" class="social-pill">Instagram</a>
+      <a href="#" class="social-pill">Twitter / X</a>
+      <a href="#" class="social-pill">YouTube</a>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;position:relative;z-index:1;">
+    <span style="font-size:14px;color:rgba(255,255,255,.25);">© 2024 — 2025 Fachriditya Tbk</span>
+    <span style="font-size:14px;color:rgba(255,255,255,.25);">Privasi — Ketentuan</span>
+  </div>
+
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
